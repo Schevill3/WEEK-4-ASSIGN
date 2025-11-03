@@ -1,0 +1,11 @@
+title,body,label,is_bug,text
+Crash when opening settings,App crashes immediately when I open settings page after latest update.,bug,1,Crash when opening settings App crashes immediately when I open settings page after latest update.
+Feature request: export CSV,Please add an export to CSV function for reports.,enhancement,0,Feature request: export CSV Please add an export to CSV function for reports.
+Typo in About page,Small typo in the About page: 'develoment' should be 'development'.,bug,1,Typo in About page Small typo in the About page: 'develoment' should be 'development'.
+Improve login UX,Login requires too many clicks. Consider single sign-on.,enhancement,0,Improve login UX Login requires too many clicks. Consider single sign-on.
+App freezes on save,When saving profile the app becomes unresponsive.,bug,1,App freezes on save When saving profile the app becomes unresponsive.
+Add dark mode,Would love a dark theme for night use.,enhancement,0,Add dark mode Would love a dark theme for night use.
+Error 500 on profile update,Server returns error 500 intermittently when updating profile picture.,bug,1,Error 500 on profile update Server returns error 500 intermittently when updating profile picture.
+Documentation: API auth examples,Add examples for API authentication in README.,documentation,0,Documentation: API auth examples Add examples for API authentication in README.
+Memory leak in image processing,Observed increased memory usage when processing large images.,bug,1,Memory leak in image processing Observed increased memory usage when processing large images.
+Refactor settings module,Settings module is monolithic and needs refactor for maintainability.,refactor,0,Refactor settings module Settings module is monolithic and needs refactor for maintainability.

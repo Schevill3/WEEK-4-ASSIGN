@@ -1,0 +1,15 @@
+{
+  "project": "AI-Software-Engineering-Week4",
+  "author": "Schevill Lynder",
+  "files": [
+    "screenshots",
+    "bug_classifier.joblib",
+    "tfidf_vectorizer.joblib",
+    "notebook.ipynb",
+    "data.csv",
+    "train_bug_model.py",
+    "requirements.txt",
+    "README.md",
+    "report.pdf"
+  ]
+}
